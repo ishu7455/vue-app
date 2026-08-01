@@ -79,7 +79,7 @@ console.log('User data: ' + JSON.stringify(user))
         
                   <div class="col-md-6">
                     <div class="form-group">
-                        <label>Status</label>
+                        <label>Status uuu</label>
 
                         <div class="custom-control custom-switch mt-2">
                             <input
